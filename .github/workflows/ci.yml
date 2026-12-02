@@ -19,10 +19,10 @@ jobs:
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: wasm32-wasip1
+          targets: wasm32-wasip2
 
       - name: Check compilation
-        run: cargo check --target wasm32-wasip1
+        run: cargo check --target wasm32-wasip2
 
   fmt:
     name: Format
@@ -47,8 +47,8 @@ jobs:
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: wasm32-wasip1
+          targets: wasm32-wasip2
           components: clippy
 
       - name: Run clippy
-        run: cargo clippy --target wasm32-wasip1 -- -D warnings
+        run: cargo clippy --target wasm32-wasip2 -- -D warnings

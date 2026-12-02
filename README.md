@@ -198,12 +198,12 @@ For enhanced highlighting, enable semantic tokens from hledger-lsp by adding the
 ### Prerequisites
 
 - [Rust](https://rustup.rs/)
-- wasm32-wasip1 target: `rustup target add wasm32-wasip1`
+- wasm32-wasip2 target: `rustup target add wasm32-wasip2`
 
 ### Building
 
 ```bash
-cargo build --target wasm32-wasip1 --release
+cargo build --target wasm32-wasip2 --release
 ```
 
 ### Testing Locally

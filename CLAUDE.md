@@ -10,13 +10,13 @@ Zed editor extension for hledger journal and rules files. Provides syntax highli
 
 ```bash
 # Build the extension (produces WASM)
-cargo build --target wasm32-wasip1 --release
+cargo build --target wasm32-wasip2 --release
 
 # Check code without building
-cargo check --target wasm32-wasip1
+cargo check --target wasm32-wasip2
 ```
 
-Prerequisites: Rust with wasm32-wasip1 target (`rustup target add wasm32-wasip1`).
+Prerequisites: Rust with wasm32-wasip2 target (`rustup target add wasm32-wasip2`).
 
 ## Architecture
 
@@ -38,7 +38,7 @@ Prerequisites: Rust with wasm32-wasip1 target (`rustup target add wasm32-wasip1`
 Before every commit, run:
 
 ```bash
-cargo fmt --check && cargo check --target wasm32-wasip1
+cargo fmt --check && cargo check --target wasm32-wasip2
 ```
 
 Fix any issues before committing. Do not skip these checks.
