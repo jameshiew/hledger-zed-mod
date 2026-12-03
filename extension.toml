@@ -7,8 +7,8 @@ description = "Plain-text accounting with hledger: syntax highlighting and LSP s
 repository = "https://github.com/jameshiew/hledger-zed"
 
 [grammars.ledger]
-repository = "https://github.com/jameshiew/tree-sitter-ledger"
-rev = "d144648c4c4ec3c9635821e0ca82d21e0dc228f9"
+repository = "https://github.com/cbarette/tree-sitter-ledger"
+rev = "d5f3973cfe2d42f98819336ce6334ada75b7696f"
 
 [language_servers.hledger-lsp]
 name = "hledger-lsp"
